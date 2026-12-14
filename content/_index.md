@@ -26,6 +26,7 @@ Intelligent systems — whether software applications, AI reasoning tools, or au
 # Publications {#publications}
 
 ### 2026
+* **Requirements as Oracle: Agentic Exploration over Simulated Software for Acceptance Test Generation.** Fanyu Wang, Chetan Arora, Yonghui Liu, Chakkrit Tantithamthavorn, Aldeida Aleti, Yutan Huang, Zhenchang Xing. *The 34th edition of the IEEE International Conference on Software Analysis, Evolution, and Reengineering (SANER 2027)*, 2027.
 * **The Role of Grammar in Transformer Encoder: Does It Really Matter the Language Encoding Process?** **Fanyu Wang**, Chetan Arora, Zhenping Xie. *Neural Networks (NN)*, 2026.
 * **Requirements-Augmented Generation for Trustworthy Acceptance Testing of LLM-Based Software.** **Fanyu Wang**, Chetan Arora, Zhenping Xie, Yonghui Liu, Kla Tantithamthavorn, Aldeida Aleti, Siwei Jiang. *41st IEEE/ACM International Conference on Automated Software Engineering (ASE 2026)*, 2026.
 * **LePREC: Reasoning as Classification over Structured Factors for Assessing Relevance of Legal Issues.** **Fanyu Wang**, Xiaoxi Kang, Paul Burgess, Aashish Srivastava, Chetan Arora, Adnan Trakic, Lay-Ki Soon, Md Khalid Hossain and Lizhen Qu. *The 64th Annual Meeting of the Association for Computational Linguistics*, 2026
