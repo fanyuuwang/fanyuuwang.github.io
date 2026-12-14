@@ -77,6 +77,7 @@ Intelligent systems — whether software applications, AI reasoning tools, or au
 - *2016.09 - 2020.06*, **B.S. in Science**, Dalian Maritime University, China.
 
 # Employment and Internships {#internships}
+- *2026.11 - 2027.01*, Visiting Researcher at LERO (the Research Ireland Centre for Software), Ireland.
 - *2025.09 - Present*, Research Scholar on Legal Compliance for Trustworthy LLM Reasoning, Monash University, Australia.
 - *2024.07 - 2025.07*, Research Assistant on Legal and Safety AI, Monash University, Australia.
 - *2024.07 - 2024.12*, Teaching Associate on FIT1056 - Introduction to Software Engineering, Monash University, Australia.
